@@ -27,12 +27,11 @@ We are looking for candidates with the following skills and experience:
 Bachelor Degree, ideally in Computer Science & Electrical Engineering (or equivalent),
 Experience in building and deploying cloud solutions (AWS preferred),
 Knowledge of :
-
-o Hadoop ecosystem (Apache/Cloudera/Hortonworks distributions),
-o SQL and NoSQL databases (Postgres, Cassandra, HBase, etc.),
-o Linux systems (RHEL or CentOS preferred),
-o Agile/Scrum & DevOps environments,
-o System automation
+Hadoop ecosystem (Apache/Cloudera/Hortonworks distributions),
+SQL and NoSQL databases (Postgres, Cassandra, HBase, etc.),
+Linux systems (RHEL or CentOS preferred),
+Agile/Scrum & DevOps environments,
+System automation
 Understanding of distributed computing principles,
 Ability in finance, budgets, planning and roadmaps management,
 Ability in working with engineering teams to translate customer needs into technology solutions that scale operationally,

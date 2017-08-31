@@ -38,3 +38,5 @@ Ability in working with engineering teams to translate customer needs into techn
 Team player attitude, keen to be developed and develop others,
 Sense of details & passion for software and technologies that solve problems,
 Advanced level of English, French would be a plus.
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com

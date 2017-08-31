@@ -41,3 +41,5 @@ Strong analytical problem solving ability,
 Unwavering commitment to operational security and best practices,
 Curiosity, sense of details,
 Advanced level of English, French would be appreciated.
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com
